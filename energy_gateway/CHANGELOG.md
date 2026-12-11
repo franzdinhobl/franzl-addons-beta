@@ -1,3 +1,10 @@
+## 2.1.1
+
+**Franzl Gateway ersetzt: das alte erfährt es sofort.** Zieht dein Zuhause auf
+ein neues Franzl Gateway um, fragt das alte gleich nach, sobald seine
+Verbindung nach außen abgewiesen wird, statt bis zum nächsten Abgleich zu
+warten. Danach steuert es nichts mehr.
+
 ## 2.1.0
 
 **Netzzähler fällt aus: ich starte nichts Neues mit Sonne.** Liefert dein
